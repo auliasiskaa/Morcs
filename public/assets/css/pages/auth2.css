@@ -1,0 +1,109 @@
+body,
+html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('assets/img/bg2.jpg');
+    /* Ganti dengan path gambar Anda */
+    background-size: cover;
+    /* Pastikan gambar memenuhi seluruh halaman */
+    background-position: center;
+    /* Pusatkan gambar */
+    background-repeat: no-repeat;
+    /* Hindari pengulangan gambar */
+}
+
+#auth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+#auth-left {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.auth-logo {
+    display: flex;
+    justify-content: center;
+    /* Pusatkan secara horizontal */
+    align-items: center;
+    /* Pusatkan secara vertikal */
+    margin-bottom: 15px;
+    /* Atur margin bawah */
+}
+
+.auth-logo img {
+    width: 100px;
+    /* Atur lebar logo */
+    height: 100px;
+    /* Proporsional tinggi logo */
+}
+
+.auth-title {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #6c757d;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    height: 45px;
+    font-size: 0.95rem;
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+}
+
+.form-control-icon {
+    position: absolute;
+    top: 30%;
+    left: 15px;
+    transform: translateY(0%);
+    color: #6c757d;
+}
+
+.form-group.position-relative input {
+    padding-left: 40px;
+}
+
+.form-check-label {
+    font-size: 0.9rem;
+}
+
+.btn {
+    width: 100%;
+    height: 50px;
+    font-size: 1rem;
+    border-radius: 6px;
+}
+
+.text-center {
+    margin-top: 20px;
+}
+
+.text-center a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.text-center a:hover {
+    text-decoration: underline;
+}
